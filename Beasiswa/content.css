@@ -1,0 +1,20 @@
+
+.navbar-custom{
+    background-color: #4a4646;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.btn-purple{
+    background-color:#6e6c6b;
+    color: aliceblue;
+    border: rgb(120, 105, 127)
+}
+
+.btn-purple:hover{
+    background-color: darkslateblue;
+}
+
+.footer-custom{
+    background-color:#edd2cf;
+    font-family: 'Times New Roman', Times, serif;
+}
